@@ -1,0 +1,17 @@
+# Data files (too big)
+data/raw/
+*.csv
+*.csv.gz
+*.parquet
+*.duckdb
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
