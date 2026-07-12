@@ -1,0 +1,13 @@
+Expernetic\_Data\_Engineering\_Requirements
+
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+duckdb
+scipy
+scikit-learn
+folium
+jupyter
+python-dotenv
